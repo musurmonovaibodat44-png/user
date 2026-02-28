@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foydalanuvchi ma`lumoti</title>
+    <style>
+        button{
+            background-color: rgb(112, 169, 210);
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <label for="ism"><h4>Ismingizni kiriting:</h4></label>
+        <input type="text" name="ism" id="ism" placeholder="Ism" required maxlength="15" minlength="3">
+        <br>
+        <label for="familiya"><h4>Familiyangizni kiriting:</h4></label>
+        <input type="text" name="familiya" id="familiya" placeholder="Familiya" required maxlength="20" minlength="3">
+        <br>
+        <label for="yosh"><h4>Yoshingizni kiriting:</h4></label>
+        <input type="number" name="yosh" id="yosh" placeholder="Yosh" required maxlength="120" min="2">
+        <br>
+        <label for="viloyat"><h4>Viloyatingizni tanlang:</h4></label>
+         <select name="viloyat" id="viloyat">
+            <option value="" disabled selected>Tanlang</option>
+            <option value="Toshkent">Toshkent</option>
+            <option value="Qashqadaryo">Qashqadaryo</option>
+        </select>
+      <label for="parol"><h4>Parolni kiriting:</h4></label>
+      <input type="password" name="parol" id="parol" placeholder="parol" min="3" max="10">
+        <label for="sana"><h4>Tug`ilgan sanangizni kiriting:</h4></label>
+        <input type="date" name="sana" id="sana" placeholder="sanani kiriting">
+        <br>
+        <label for="bio"><h4>Bio:</h4></label>
+        <textarea name="bio" id="bio"></textarea>
+        <br>
+        <button type="reset">Tozalash</button>
+        <button type="submit">Yuborish</button>
+    </form>
+    <form action="">
+        <h4>1.Dunyodagi eng ko'p piramidaga ega mamlakat qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Misr">Misr
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="sudan">Sudan
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Meksika">Meksika
+        </li>
+     </ol>
+     <h4>2.Dunyodagi eng katta cho'l qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Sahroyi Kabir">Sahroyi kabir
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Gobi">Gobi
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Antarktida">Antarktida
+        </li>
+     </ol>
+     <h4>3.Qaysi okean Yer yuzasining deyarli uchdan bir qismini egallaydi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Tinch">Tinch
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Shimoliy muz">Shimoliy Muz
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="hind">Hind
+        </li>
+     </ol>
+     <h4>4.Qaysi davlat ham Osiyo, ham Yevropa qit`asida joylashgan?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Misr">Misr
+        </li>
+        <li>
+            <input type="radio" name="savol_2" value="Turkiya">Turkiya
+        </li>
+        <li>
+            <input type="radio" name="savol_3" value="Ispaniya">Ispaniya
+        </li>
+     </ol>
+     <h4>5.Dunyo xaritasidagi eng uzun daryo qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Amazonka">Amazonka
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Missisipi">Missisipi
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Nil">Nil
+        </li>
+     </ol>
+     <h4>6.Qaysi davlat hududida bir vaqtning o`zida 11 ta soat mintaqasi mavjud?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Yaponiya">Yaponiya
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Xitoy">Xitoy
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Rossiya">Rossiya
+        </li>
+     </ol>
+     <h4>7.Eng katta materik (qit`a) qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Afrika">Afrika
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="yevrosiyo">Yevrosiyo
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Antarktida">Antarktida
+        </li>
+     </ol>
+     <h4>8.Yer yuzidagi eng baland tog` cho`qqisi qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Monblan">Monblan
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="klimanjaro">Klimanjaro
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="everest">Everest
+        </li>
+     </ol>
+     <h4>9.Qaysi davlat aholi soni bo`yicha dunyoda birinchi o`rinda turadi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="Rossiya">Rossiya
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Xitoy">Xitoy
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="hindiston">Hindiston
+        </li>
+     </ol>
+    <h4>10.Eng kichik materik qaysi?</h4>
+     <ol type="A">
+        <li>
+          <input type="radio" name="savol_1" value="osiyo">Osiyo
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Yevropa">Yevropa
+        </li>
+        <li>
+            <input type="radio" name="savol_1" value="Avstraliya">Avstraliya
+        </li>
+     </ol>
+     <button type="reset">Tozalash</button>
+        <button type="submit">Yuborish</button>
+        <br>
+        <br>
+        <br>
+    </form>
+</body>
+</html>
